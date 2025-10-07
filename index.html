@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Project Library</title>
+  </head>
+  <body>
+    <div class="head">
+      <img src="./images/38806-removebg-preview.png" width="143px" alt="" />
+      <h1>My Library</h1>
+    </div>
+    
+    <button class="btn-new">New Book</button>
+
+    <!-- display the card -->
+    <div class="main-container"></div>
+
+    <dialog class="modal" id="modal">
+      <h2>Add a new book to your library</h2>
+
+      <form action="" class="form" method="dialog">
+        <label for="book-name">Book Name :&nbsp; &nbsp;</label>
+        <input type="text" name="book-name" id="book-name" required />
+        <br />
+        <label for="author-name">Author Name :</label>
+        <input type="text" name="author-name" id="author-name" required />
+        <br />
+        <label for="pages">Pages :&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</label>
+        <input type="number" name="pages" id="pages" min="1" required />
+
+        <h4>Have you already read this book ?</h4>
+        <div class="radio">
+          <div>
+            <input type="radio" id="read" name="readInfo" value="read" />
+            <label for="read">Read</label>
+          </div>
+
+          <div>
+            <input type="radio" id="not-yet" name="readInfo" value="not-yet" />
+            <label for="not-yet">Not Yet</label>
+          </div>
+
+          <div>
+            <button class="btn-add">Add Book</button>
+            <button class="btn-close">X</button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="main.js"></script>
+  </body>
+</html>

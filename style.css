@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+.head {
+  display: flex;
+  justify-content: center;
+}
+.head > h1 {
+  padding-top: 55px;
+  text-decoration: underline;
+  text-decoration: underline solid rgba(163, 163, 167, 0.911) 24%;
+}
+.main-container {
+  background-color: #fff5d7;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+.modal {
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 5px;
+  position: relative;
+  text-align: center;
+  line-height: 30px;
+}
+.btn-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  border: none;
+  background-color: white;
+}
+.btn-new {
+  margin: 0px 0px 20px 20px;
+  border: 0;
+  line-height: 2.5;
+  padding: 0 20px;
+  font-size: 1rem;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 1px black;
+  border-radius: 10px;
+  background-color: tomato;
+  background-image: linear-gradient(
+    to top left,
+    rgb(0 0 0 / 20%),
+    rgb(0 0 0 / 20%) 30%,
+    transparent
+  );
+  box-shadow: inset 2px 2px 3px rgb(255 255 255 / 60%),
+    inset -2px -2px 3px rgb(0 0 0 / 60%);
+}
+.btn-new:hover {
+  background-color: red;
+}
+.btn-new:active {
+  box-shadow: inset -2px -2px 3px rgb(255 255 255 / 60%),
+    inset 2px 2px 3px rgb(0 0 0 / 60%);
+}
+.book-div {
+  width: 230px;
+  height: 250px;
+  border-radius: 5px;
+  background-color: #ffaaab;
+  color: #36454f;
+  padding: 20px;
+  border: 1px solid #d3d3d3;
+  margin: 20px;
+  text-align: center;
+}
+.edit-btn {
+  background-color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+  margin-left: 190px;
+}
+.check {
+  padding: 4px 8px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+.remove-btn {
+  background-color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 5px;
+}
