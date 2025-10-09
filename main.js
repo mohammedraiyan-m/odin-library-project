@@ -10,7 +10,7 @@ const addBtn = document.querySelector(".btn-add");
 const removeBtn = document.querySelectorAll(".remove-btn");
 const checkBtn = document.querySelectorAll(".check");
 
-//user from get value
+//user form get value
 const nameInput = document.getElementById("book-name");
 const authorInput = document.getElementById("author-name");
 const pagesInput = document.getElementById("pages");
@@ -32,6 +32,7 @@ function addBookToLibrary(name, author, pages, read, id) {
   myLibrary.push(book);
 }
 
+//create a book
 function createBookCard(book) {
   const bookDiv = document.createElement("div");
   bookDiv.classList.add("book-div");
@@ -102,12 +103,14 @@ addBtn.addEventListener("click", () => {
   console.log(myLibrary);
 });
 
-// Delete the card
+// Card container select button
 container.addEventListener("click", (e) => {
   const target = e.target;
-  const bookDiv = target.closest(".book-div");
 
+  const bookDiv = target.closest(".book-div");
   if (!bookDiv) return;
+
+  //identify the same id
   const bookId = bookDiv.getAttribute("data-id");
   const bookIndex = myLibrary.findIndex((book) => book.id === bookId);
 
